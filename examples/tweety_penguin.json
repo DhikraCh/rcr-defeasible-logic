@@ -1,0 +1,10 @@
+{
+  "world": [
+    "Bird(tweety)",
+    "Penguin(tweety)",
+    "Penguin(x) -> ~Flies(x)"
+  ],
+  "defaults": [
+    "Bird(x) : Flies(x) / Flies(x)"
+  ]
+}

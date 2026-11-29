@@ -1,0 +1,8 @@
+{
+  "world": [
+    "Bird(tweety)"
+  ],
+  "defaults": [
+    "Bird(x) : Flies(x) / Flies(x)"
+  ]
+}

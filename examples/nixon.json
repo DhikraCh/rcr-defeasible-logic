@@ -1,0 +1,10 @@
+{
+  "world": [
+    "Quaker(nixon)",
+    "Republican(nixon)"
+  ],
+  "defaults": [
+    "Quaker(x) : Pacifist(x) / Pacifist(x)",
+    "Republican(x) : ~Pacifist(x) / ~Pacifist(x)"
+  ]
+}
